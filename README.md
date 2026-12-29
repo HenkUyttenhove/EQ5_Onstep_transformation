@@ -8,7 +8,8 @@ However, this kit is really not intended to be used in a more modern set-up with
 <img src="images/764596668-324a2c5a-5a22-4724-a78f-61a50ebe5537.png" width="300">
 
 In a first attempt, I have bought Nema17 motors, driver chips and ESP32, but the DIY was to difficult to solder and design.  
-At the same time, I was also looking at a harmonic drive with OnStep and this project triggered me a lot.  On a breadboard, I created a first
-version of the Onstep v2, but it was not what I targeted.
+At the same time, I was also looking at a harmonic drive with OnStep and this project triggered me a lot.  
+On a breadboard, I created a first version of the Onstep v2, but it was not what I targeted so I was looking for a motherboard taking the burden of soldering away and found the FYSETC E4 card.   (https://onstep.groups.io/g/main/wiki/32747)
+
 
 
