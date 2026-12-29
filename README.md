@@ -11,5 +11,10 @@ In a first attempt, I have bought Nema17 motors, driver chips and ESP32, but the
 At the same time, I was also looking at a harmonic drive with OnStep and this project triggered me a lot.  
 On a breadboard, I created a first version of the Onstep v2, but it was not what I targeted so I was looking for a motherboard taking the burden of soldering away and found the FYSETC E4 card.   (https://onstep.groups.io/g/main/wiki/32747)
 
+## My requirements
+- Have a recent Onstep firmware with speed control so GoTo works fine
+- Reduce the number of boxes and cables by using a controller box and a single motor (concept LXD75 or Skywatcher AZEQ5)
+- Support for [NiNa](https://nighttime-imaging.eu/), Kstars but even more Touch'n Stars
+
 
 
