@@ -6,7 +6,7 @@ I already installed the default motorkit with support for ST4 commands.
 However, this kit is really not intended to be used in a more modern set-up with NiNA or Kstars and therefore wasn't actually used.
 
 <img src="images/764596668-324a2c5a-5a22-4724-a78f-61a50ebe5537.png" width="300">
-<img src="images/20261226_154236_small.jpg" width="300">
+<img src="images/20221226_123524_small.jpg" width="300">
 
 
 In a first attempt, I have bought Nema17 motors, driver chips and ESP32, but the DIY was to difficult to solder and design.  
